@@ -75,9 +75,9 @@ error-message-translator/
 ### Installation
 
 ```bash
-git clone https://github.com/madan9876/error-message-translator.git
+git clone https://github.com/madan9876/Error-Message-Translator.git
 
-cd error-message-translator
+cd Error-Message-Translator
 
 npm install
 ```
