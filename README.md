@@ -75,8 +75,10 @@ error-message-translator/
 ### Installation
 
 ```bash
-git clone https://github.com/madan9876/skill-lab-web-development.git
-cd skill-lab-web-development
+git clone https://github.com/madan9876/error-message-translator.git
+
+cd error-message-translator
+
 npm install
 ```
 
