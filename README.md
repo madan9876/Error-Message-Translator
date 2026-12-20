@@ -36,6 +36,13 @@ error-message-translator/
 ├── package.json
 ├── postcss.config.mjs
 ├── tsconfig.json
+├── public/
+│   └── screenshots/
+│       ├── homepage.png
+│       ├── error-input.png
+│       ├── translation-result.png
+│       ├── suggested-fixes.png
+|       └── before-after-fix.png
 └── src/
     ├── app/
     │   ├── api/
@@ -64,7 +71,22 @@ error-message-translator/
         ├── types.ts
         └── validation.ts        # Shared Zod schemas & safe URL helpers
 ```
+## Application Screenshots
 
+### 1. Homepage
+![Homepage](public/screenshots/homepage.png)
+
+### 2. Error Message Input
+![Error Input](public/screenshots/error-input.png)
+
+### 3. Translation Result
+![Translation Result](public/screenshots/translation-result.png)
+
+### 4. Suggested Fixes
+![Suggested Fixes](public/screenshots/suggested-fixes.png)
+
+### 5. Before → After Code Fix
+![Before After Fix](public/screenshots/before-after-fix.png)
 ## Getting Started
 
 ### Prerequisites
